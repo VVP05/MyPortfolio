@@ -4,38 +4,158 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portfolio của Võ Văn Phụng</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
-  </head>
+  <style>
+    .skill-section {
+        padding-top: 140px; 
+        padding-bottom: 80px;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .services-section {
+        padding-top: 140px; 
+        padding-bottom: 80px;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .project-box {
+        background-color: rgba(30, 40, 50, 0.7); 
+        border-radius: 8px;
+        padding: 30px;
+        margin: 20px 0;
+        box-shadow: 0 4px 15px var(--box-shadow-dark);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        text-align: left; 
+    }
+
+    .project-box:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 25px var(--box-shadow-dark);
+    }
+
+    .project-box h3 {
+        color: var(--highlight-color);
+        margin-top: 0;
+        margin-bottom: 15px;
+        font-size: 1.5em;
+    }
+
+    .project-box h3 i {
+        margin-right: 10px;
+    }
+
+    .project-box p {
+        color: var(--secondary-text-color);
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+
+    .project-box .btn-download-cv {
+        display: inline-block;
+        background-color: var(--button-bg);
+        color: var(--button-text);
+        padding: 10px 20px;
+        border-radius: 5px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: background-color 0.3s ease, transform 0.3s ease;
+    }
+
+    .project-box .btn-download-cv:hover {
+        background-color: #e6a500; 
+        transform: translateY(-2px);
+    }
+
+    .project-box .btn-download-cv i {
+        margin-left: 8px;
+    }
+
+    .contact-section {
+        padding-top: 140px; 
+        padding-bottom: 80px;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center; 
+    }
+
+    .contact-form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        max-width: 500px;
+        margin: 30px auto 0;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        padding: 12px;
+        border: none;
+        border-radius: 5px;
+        background-color: rgba(255, 255, 255, 0.1);
+        color: var(--primary-text-color);
+        font-family: 'Poppins', sans-serif;
+    }
+
+    .contact-form input::placeholder,
+    .contact-form textarea::placeholder {
+        color: var(--secondary-text-color);
+    }
+
+    .contact-form button {
+        padding: 12px;
+        background-color: var(--highlight-color);
+        color: var(--button-text);
+        border: none;
+        border-radius: 5px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+
+    .contact-form button:hover {
+        background-color: #e6a500;
+    }
+  </style>
+</head>
 <body>
 
   <div id="particles-js"></div> 
 
   <header class="navbar">
     <div class="container">
-      <a href="index.html" class="navbar-logo">
-    <img src="logo.png" alt="Logo của Văn Phụng">
+      <a href="#home" class="navbar-logo">
+    <img src="assets/images/logo.png" alt="Logo của Văn Phụng">
 </a>
       <nav>
         <ul>
-          <li><a href="index.html" class="active">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="skill.html">Skill</a></li>
-          <li><a href="project.html">Project</a></li>
-          <li><a href="contact.html" class="btn-contact">Contact Me</a></li>
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skill">Skill</a></li>
+          <li><a href="#project">Project</a></li>
+          <li><a href="#contact" class="btn-contact">Contact Me</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <section class="hero-section">
+  <!-- HOME SECTION -->
+  <section id="home" class="hero-section">
     <div class="container">
       <div class="hero-content">
         <div class="profile-image-container" data-aos="zoom-in" data-aos-duration="1500">
-          <img src="profile.jpg" alt="Ảnh đại diện Võ Văn Phụng" class="profile-image">
+          <img src="assets/images/profile.jpg" alt="Ảnh đại diện Võ Văn Phụng" class="profile-image">
         </div>
         <div class="intro-text">
           <p class="greeting" data-aos="fade-right" data-aos-delay="200">I'm Văn Phụng</p>
@@ -50,8 +170,157 @@
     </div>
   </section>
 
-  <section class="image-showcase-section">
+  <!-- ABOUT SECTION -->
+  <section id="about" class="about-section">
+    <div class="about-flex-wrapper">
+      <div class="about-image about-image-left" data-aos="fade-right" data-aos-delay="50">
+        <img src="assets/images/banner1.png" alt="Ảnh minh họa 1">
+      </div>
+      <div class="container fade-in-section">
+        <h2 data-aos="fade-right"><i class="fas fa-id-card"></i> Thông tin cá nhân</h2>
+        
+        <div class="personal-info-wrapper" data-aos="fade-up" data-aos-delay="100">
+            <ul class="personal-details-list">
+              <li><strong>Tên đầy đủ:</strong> Võ Văn Phụng</li>
+              <li><strong>Ngày sinh:</strong> 20/11/2005</li>
+              <li><strong>Địa chỉ:</strong> Quận 12, TP HCM</li>
+              <li><strong>Học vấn:</strong> Sinh viên năm 2 ngành Hệ thống Thông tin Quản lý (MIS) tại Trường Đại Học Giao Thông Vận Tải TP HCM</li>
+            </ul>
+            <div class="personal-info-image" data-aos="zoom-in" data-aos-delay="200">
+                <img src="assets/images/profile1.png" alt="Ảnh thông tin cá nhân">
+            </div>
+        </div>
+        <h2 data-aos="fade-right" data-aos-delay="200"><i class="fas fa-bullseye"></i> Mục tiêu nghề nghiệp</h2>
+        <ul data-aos="fade-up" data-aos-delay="300">
+          <li>Tôi mong muốn trở thành một <strong>chuyên viên phân tích dữ liệu</strong>, nơi tôi có thể ứng dụng các kiến thức về quản trị hệ thống, công nghệ thông tin và kỹ năng phân tích để hỗ trợ doanh nghiệp ra quyết định chính xác và hiệu quả hơn.</li>
+        </ul>
+
+        <h2 data-aos="fade-right" data-aos-delay="400"><i class="fas fa-graduation-cap"></i> Quá trình học tập</h2>
+        <ul data-aos="fade-up" data-aos-delay="500">
+          <li>2023 – nay: Sinh viên ngành MIS, Trường Đại học Giao Thông Vận Tải TP HCM</li>
+          <li>Đã học các môn: lập trình Python, C++, cơ sở dữ liệu, phân tích hệ thống, quản lý dự án,...</li>
+        </ul>
+
+        <h2 data-aos="fade-right" data-aos-delay="600"><i class="fas fa-palette"></i> Sở thích cá nhân</h2>
+        <ul data-aos="fade-up" data-aos-delay="700">
+          <li>Nghe nhạc, Chơi Game</li>
+          <li>Đọc sách phát triển bản thân</li>
+          <li>Tìm hiểu công nghệ mới</li>
+        </ul>
+      </div>
+
+      <div class="about-image about-image-right" data-aos="fade-left" data-aos-delay="50">
+        <img src="assets/images/banner2.jpeg" alt="Ảnh minh họa 2">
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILL SECTION -->
+  <section id="skill" class="skill-section">
     <div class="container">
+      <h2 data-aos="fade-right"><i class="fas fa-code"></i> Kỹ năng chuyên môn</h2>
+      <div class="skill-section-content-wrapper">
+        <div class="skill-illustration-left" data-aos="fade-right" data-aos-delay="100">
+          <img src="assets/images/banner5.jpg" alt="Minh họa kỹ năng lập trình">
+        </div>
+        <div class="skills-section">
+          <div class="skill-box" data-aos="zoom-in" data-aos-delay="200">
+            <h3>Ngôn ngữ & Công nghệ</h3>
+            <ul class="skill-list">
+              <li><i class="fab fa-html5"></i> HTML</li>
+              <li><i class="fab fa-css3-alt"></i> CSS</li>
+              <li><i class="fab fa-python"></i> Python</li>
+              <li><i class="fab fa-js"></i> JavaScript</li>
+              <li><i class="fas fa-robot"></i> C++</li>
+            </ul>
+          </div>
+
+          <div class="skill-box" data-aos="zoom-in" data-aos-delay="400">
+            <h3>Công cụ & Frameworks</h3>
+            <ul class="skill-list">
+              <li><i class="fas fa-laptop-code"></i> Visual Studio Code</li>
+              <li><i class="fas fa-code-branch"></i> MySQL / SQLite</li>
+            </ul>
+          </div>
+        </div>
+        <div class="skill-illustration-right" data-aos="fade-left" data-aos-delay="100">
+          <img src="assets/images/banner4.jpg" alt="Minh họa công cụ phát triển">
+        </div>
+      </div>
+
+      <h2 data-aos="fade-right" data-aos-delay="500"><i class="fas fa-users"></i> Kỹ năng mềm</h2>
+      <div class="skills-section">
+        <div class="skill-box" data-aos="zoom-in" data-aos-delay="600">
+          <h3>Giao tiếp & hợp tác</h3>
+          <ul class="skill-list">
+            <li><i class="fas fa-comments"></i> Giao tiếp hiệu quả</li>
+            <li><i class="fas fa-users-cog"></i> Làm việc nhóm</li>
+          </ul>
+        </div>
+
+        <div class="skill-box" data-aos="zoom-in" data-aos-delay="800">
+          <h3>Tư duy & kỷ luật</h3>
+          <ul class="skill-list">
+            <li><i class="fas fa-lightbulb"></i> Giải quyết vấn đề</li>
+            <li><i class="fas fa-brain"></i> Tư duy phản biện</li>
+            <li><i class="fas fa-book-reader"></i> Tự học, tự nghiên cứu</li>
+            <li><i class="fas fa-tasks"></i> Quản lý thời gian</li>
+            <li><i class="fas fa-chart-line"></i> Phân tích dữ liệu cơ bản</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECT SECTION -->
+  <section id="project" class="services-section">
+    <div class="container">
+      <h2 data-aos="fade-right"><i class="fas fa-project-diagram"></i> Đồ án đã làm</h2>
+
+      <div class="project-box" data-aos="fade-left" data-aos-delay="100">
+        <h3><i class="fas fa-chart-line"></i> Đồ án: Dự đoán vỡ nợ với khoản vay tiêu dùng</h3>
+        <p>Phân tích dữ liệu và xây dựng mô hình học máy để dự đoán khả năng vỡ nợ đối với các khoản vay tiêu dùng. Thực hiện bằng Google Colab và Python.</p>
+        <a href="https://colab.research.google.com/drive/1suFXVLTm-9D0sEwPgwWI-XwiBocZxjVx?usp=sharing#scrollTo=KmPNN1kGRMmF" target="_blank" class="btn-download-cv">
+          Xem trên Google Colab <i class="fas fa-external-link-alt"></i>
+        </a>
+      </div>
+
+      <div class="project-box" data-aos="fade-left" data-aos-delay="300">
+        <h3><i class="fas fa-file-alt"></i> Báo cáo đồ án Word</h3>
+        <p>Đồ án Quản lý hiến máu tình nguyện. Báo cáo chi tiết về phân tích hệ thống, thiết kế cơ sở dữ liệu và triển khai ứng dụng quản lý.</p>
+        <a href="HeThongQuanLyHienMauTinhNguyen.docx" target="_blank" class="btn-download-cv">
+          Tải báo cáo <i class="fas fa-download"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <h2 data-aos="fade-right"><i class="fas fa-envelope"></i> Liên hệ với tôi</h2>
+      <p data-aos="fade-right" data-aos-delay="100">Nếu bạn có bất kỳ câu hỏi nào hoặc muốn hợp tác, hãy liên hệ qua thông tin bên dưới:</p>
+
+      <div class="contact-info" data-aos="fade-up" data-aos-delay="200">
+        <p>
+            <i class="fas fa-envelope"></i> Email: <a href="mailto:vovanphung20112005@gmail.com">vovanphung20112005@gmail.com</a>
+        </p>
+        <p>
+            <i class="fas fa-phone-alt"></i> Số điện thoại & Zalo: <a href="tel:0355523796">0355 523 796</a>
+        </p>
+      </div>
+
+      <div class="social-icons" data-aos="fade-up" data-aos-delay="400">
+        <a href="https://www.facebook.com/share/1AdqmGHZ7k/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/v.vanphung_/" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://github.com/VVP05" target="_blank"><i class="fab fa-github"></i></a>
+      </div>
+      <form class="contact-form" data-aos="fade-up" data-aos-delay="600">
+        <input type="text" placeholder="Tên của bạn" required>
+        <input type="email" placeholder="Email của bạn" required>
+        <textarea placeholder="Nội dung tin nhắn" required></textarea>
+        <button type="submit">Gửi tin nhắn</button>
+      </form>
     </div>
   </section>
 
@@ -64,10 +333,9 @@
     AOS.init({
         duration: 1000,
         easing: 'ease-out-quad',
-        once: true,
+        once: false,
     });
-    
   </script>
-  <script src="script.js"></script>
+  <script src="assets/js/script.js"></script>
 </body>
 </html>
